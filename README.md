@@ -57,4 +57,4 @@ Spring Security 기반 인증·인가 기능 구현과 세션 처리 흐름 분�
 고속도로 경로 기반 휴게소 정보 서비스입니다.  
 외부 API 연동 구조화, Docker 기반 배포, AI 에이전트 개발 하네스를 설계·운영하고 있습니다.
 
-[서비스 보기 →](https://rest-route.o-r.kr)
+[서비스 보기 →](https://www.rest-route.o-r.kr)
