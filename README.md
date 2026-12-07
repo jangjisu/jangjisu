@@ -1,6 +1,6 @@
+<!-- retro-loop:start -->
 ## 소개
 
-<!-- retro-loop:start -->
 Java·Spring 기반 시스템에서 외부 API 연동 구조를 구현·개선하는 업무를 주로 수행했으며,  
 Spring Security 기반 인증·인가 기능 구현과 세션 처리 흐름 분석을 경험했습니다.
 
@@ -12,7 +12,6 @@ Spring Security 기반 인증·인가 기능 구현과 세션 처리 흐름 분�
 
 개인 프로젝트에서 AI 에이전트를 활용하며,  
 일관된 개발 절차와 품질 기준을 적용하기 위한 하네스를 구성해본 경험이 있습니다.
-<!-- retro-loop:end -->
 
 ---
 
@@ -49,6 +48,7 @@ Spring Security 기반 인증·인가 기능 구현과 세션 처리 흐름 분�
 ![AWS Lightsail](https://img.shields.io/badge/AWS_Lightsail-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<!-- retro-loop:end -->
 
 ---
 
